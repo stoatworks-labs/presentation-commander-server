@@ -24,19 +24,19 @@ running on the demo data it ships with, and there's no presentation laptop paire
 
 ## Download
 
-**[v1.1.4](https://github.com/stoatworks-labs/presentation-commander-server/releases/tag/v1.1.4)** — prebuilt for macOS, Windows and Linux. Pick your platform:
+**[v1.1.5](https://github.com/stoatworks-labs/presentation-commander-server/releases/tag/v1.1.5)** — prebuilt for macOS, Windows and Linux. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Apple Silicon, Intel</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Apple Silicon · .dmg disk image | [`presentation-commander-server-1.1.4-arm64.dmg`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.4/presentation-commander-server-1.1.4-arm64.dmg) | 149 MB |
-| Intel · .dmg disk image | [`presentation-commander-server-1.1.4-x64.dmg`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.4/presentation-commander-server-1.1.4-x64.dmg) | 156 MB |
-| Apple Silicon · .pkg installer | [`presentation-commander-server-1.1.4-macos-arm64.pkg`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.4/presentation-commander-server-1.1.4-macos-arm64.pkg) | 149 MB |
-| Intel · .pkg installer | [`presentation-commander-server-1.1.4-macos-x64.pkg`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.4/presentation-commander-server-1.1.4-macos-x64.pkg) | 156 MB |
-| Apple Silicon · .zip archive | [`Presentation.Commander.Server-1.1.4-arm64-mac.zip`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.4/Presentation.Commander.Server-1.1.4-arm64-mac.zip) | 149 MB |
-| Intel · .zip archive | [`Presentation.Commander.Server-1.1.4-mac.zip`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.4/Presentation.Commander.Server-1.1.4-mac.zip) | 156 MB |
+| Apple Silicon · .dmg disk image | [`presentation-commander-server-1.1.5-arm64.dmg`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/presentation-commander-server-1.1.5-arm64.dmg) | 140 MB |
+| Intel · .dmg disk image | [`presentation-commander-server-1.1.5-x64.dmg`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/presentation-commander-server-1.1.5-x64.dmg) | 147 MB |
+| Apple Silicon · .pkg installer | [`presentation-commander-server-1.1.5-macos-arm64.pkg`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/presentation-commander-server-1.1.5-macos-arm64.pkg) | 140 MB |
+| Intel · .pkg installer | [`presentation-commander-server-1.1.5-macos-x64.pkg`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/presentation-commander-server-1.1.5-macos-x64.pkg) | 147 MB |
+| Apple Silicon · .zip archive | [`Presentation.Commander.Server-1.1.5-arm64-mac.zip`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/Presentation.Commander.Server-1.1.5-arm64-mac.zip) | 140 MB |
+| Intel · .zip archive | [`Presentation.Commander.Server-1.1.5-mac.zip`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/Presentation.Commander.Server-1.1.5-mac.zip) | 147 MB |
 
 </details>
 
@@ -45,9 +45,9 @@ running on the demo data it ships with, and there's no presentation laptop paire
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .exe installer | [`presentation-commander-server-1.1.4-x64-setup.exe`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.4/presentation-commander-server-1.1.4-x64-setup.exe) | 131 MB |
-| x64 · portable .exe | [`presentation-commander-server-1.1.4-x64-portable.exe`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.4/presentation-commander-server-1.1.4-x64-portable.exe) | 131 MB |
-| .zip archive | [`Presentation.Commander.Server-1.1.4-win.zip`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.4/Presentation.Commander.Server-1.1.4-win.zip) | 170 MB |
+| x64 · .exe installer | [`presentation-commander-server-1.1.5-x64-setup.exe`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/presentation-commander-server-1.1.5-x64-setup.exe) | 132 MB |
+| x64 · portable .exe | [`presentation-commander-server-1.1.5-x64-portable.exe`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/presentation-commander-server-1.1.5-x64-portable.exe) | 115 MB |
+| .zip archive | [`Presentation.Commander.Server-1.1.5-win.zip`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/Presentation.Commander.Server-1.1.5-win.zip) | 171 MB |
 
 </details>
 
@@ -56,9 +56,9 @@ running on the demo data it ships with, and there's no presentation laptop paire
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .deb package (Debian/Ubuntu) | [`presentation-commander-server_1.1.4_amd64.deb`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.4/presentation-commander-server_1.1.4_amd64.deb) | 118 MB |
-| x64 · .rpm package (Fedora/RHEL) | [`presentation-commander-server-1.1.4.x86_64.rpm`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.4/presentation-commander-server-1.1.4.x86_64.rpm) | 94 MB |
-| x64 · AppImage | [`presentation-commander-server-1.1.4-x86_64.AppImage`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.4/presentation-commander-server-1.1.4-x86_64.AppImage) | 144 MB |
+| x64 · .deb package (Debian/Ubuntu) | [`presentation-commander-server_1.1.5_amd64.deb`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/presentation-commander-server_1.1.5_amd64.deb) | 121 MB |
+| x64 · .rpm package (Fedora/RHEL) | [`presentation-commander-server-1.1.5.x86_64.rpm`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/presentation-commander-server-1.1.5.x86_64.rpm) | 96 MB |
+| x64 · AppImage | [`presentation-commander-server-1.1.5-x86_64.AppImage`](https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/presentation-commander-server-1.1.5-x86_64.AppImage) | 145 MB |
 
 </details>
 
