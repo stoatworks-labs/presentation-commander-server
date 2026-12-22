@@ -12,7 +12,7 @@
 window.STOATWORKS_ABOUT = Object.assign({
   "name": "Presentation Commander \u2014 Server",
   "slug": "presentation-commander-server",
-  "version": "v1.1.7",
+  "version": "v1.1.8",
   "hook": "Master control for a presentation room, over NDI",
   "licence": "MIT",
   "guide": "https://stoatworks-labs.com/software/presentation-commander-server/guide/",
