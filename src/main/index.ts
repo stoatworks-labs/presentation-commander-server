@@ -11,6 +11,8 @@ import { ndiOutputSenderService } from './services/ndiOutputSender'
 import type { AutomationCommand, NewSourceInput, Source, SceneLayer } from '../shared/types'
 import { collectDiagnostics, init as initDiag, say } from './diag/index.js'
 import { installElectronDiagnostics } from './diag/electron.js'
+import { localNetworkState } from './local-network'
+import { checkPermissionsAtLaunch } from './permissions'
 
 // Before anything that can fail, so a failure during startup is logged and
 // captured like any other. An Electron app is several processes, so the
@@ -51,6 +53,13 @@ function createWindow(): void {
 
   mainWindow.on('ready-to-show', () => {
     mainWindow.show()
+    checkPermissionsAtLaunch([
+      {
+        kind: 'local-network',
+        why: 'Without it, this app cannot find NDI sources, receive them or send its own NDI output.',
+        probe: localNetworkState
+      }
+    ])
   })
 
   mainWindow.webContents.setWindowOpenHandler((details) => {

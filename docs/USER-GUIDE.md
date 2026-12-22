@@ -85,6 +85,9 @@ and port, and that's what makes live preview work. A source added by **typing a 
 has no port, will show `connected: false`, and **will never show video** in the compositor. If a
 layer stays a grey box, this is almost always why. Use the discovery picker.
 
+On macOS the app asks for **Local Network** access the first time it opens. Without it there is no
+discovery, no NDI receive and no NDI output.
+
 Discovery is mDNS. It finds senders on the local link and doesn't cross subnets, so a sender on
 a different VLAN will never appear. That's how the network works, not a fault in the app.
 
@@ -209,7 +212,7 @@ button; send an empty message.
 | Symptom | Cause |
 |---|---|
 | **A layer shows a grey box, never video** | The NDI source was added by typing a name rather than picked from discovery, so it has no port and cannot be received ([Sources](#sources)). |
-| **A sender on the network never appears in discovery** | mDNS doesn't cross subnets. Different VLAN = invisible. |
+| **A sender on the network never appears in discovery** | mDNS doesn't cross subnets. Different VLAN = invisible. On macOS, also check the app is on under System Settings → Privacy & Security → Local Network. |
 | **Routed an output, nothing appeared on the screen** | If it's a DeckLink or Stream output, that is expected — no physical I/O exists ([What is real, and what is not](#what-is-real-and-what-is-not)). |
 | **Everything vanished after a restart** | Expected. Nothing is persisted ([Nothing is saved](#nothing-is-saved)). |
 | **Demo sources are back** | Same cause — the app reseeded ([First launch: clear out the demo data](#first-launch-clear-out-the-demo-data)). |

@@ -53,10 +53,11 @@ mac:
   # ("is damaged and can't be opened").
   identity: '-'
   extendInfo:
-    - NSCameraUsageDescription: Application requests access to the device's camera.
-    - NSMicrophoneUsageDescription: Application requests access to the device's microphone.
-    - NSDocumentsFolderUsageDescription: Application requests access to the user's Documents folder.
-    - NSDownloadsFolderUsageDescription: Application requests access to the user's Downloads folder.
+    # A map, not a list: electron-builder writes a list into Info.plist as
+    # entries named 0, 1, 2 and macOS never sees the strings.
+    NSLocalNetworkUsageDescription: >-
+      Presentation Commander Server finds NDI sources on your network, receives
+      them and sends its own NDI output.
   notarize: false
   target:
     - target: dmg
