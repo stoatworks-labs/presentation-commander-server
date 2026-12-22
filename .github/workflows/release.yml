@@ -31,8 +31,9 @@ jobs:
       matrix:
         include:
           - { name: windows-x64,  os: windows-latest, platform: '--win --x64' }
-          - { name: macos-x64,    os: macos-15,       platform: '--mac --x64' }
-          - { name: macos-arm64,  os: macos-15,       platform: '--mac --arm64' }
+          # One job: electron-builder.yml names both architectures, so each run
+          # builds both, and two jobs would upload every file twice.
+          - { name: macos,        os: macos-15,       platform: '--mac' }
           - { name: linux-x64,    os: ubuntu-latest,  platform: '--linux --x64' }
     steps:
       - uses: actions/checkout@v7
