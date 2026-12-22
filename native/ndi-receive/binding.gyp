@@ -17,7 +17,15 @@
             "xcode_settings": {
               "CLANG_CXX_LANGUAGE_STANDARD": "c++17",
               "GCC_ENABLE_CPP_EXCEPTIONS": "YES",
+              # Both architectures in one file. The addon is compiled once, by
+              # npm's postinstall, and electron-builder then packs that same
+              # file into the x64 and the arm64 app, so a build for the host
+              # alone leaves the other app unable to load it. libndi.dylib is
+              # universal, so both slices link. Not ARCHS: gyp takes only one.
+              "OTHER_CPLUSPLUSFLAGS": ["-arch", "x86_64", "-arch", "arm64"],
               "OTHER_LDFLAGS": [
+                "-arch x86_64",
+                "-arch arm64",
                 # @loader_path first, for the same reason as $ORIGIN on Linux:
                 # libndi.dylib is bundled beside the addon and the .node links
                 # it as @rpath/libndi.dylib, so without this the only rpaths are
